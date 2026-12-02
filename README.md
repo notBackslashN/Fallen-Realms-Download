@@ -18,15 +18,11 @@ If Windows says "Windows protected your PC", click **More info**, then **Run any
 
 Keep FallenRealms.exe wherever you like and start the game from it each time.
 
-Needs Windows 10 or 11 (64-bit).
+Needs Windows 10 or 11 (64-bit) and an internet connection.
 
 ## Updates
 
 When a new version is out, the launcher shows a banner. Click it and the launcher downloads the update, installs it and starts again. Your settings are kept.
-
-## Playing on your own
-
-In the launcher, open **Settings** and choose **This PC** under **Play on**. The game then runs its own servers on your PC and works without internet. Characters you make that way are separate from your online ones.
 
 ## Uninstalling
 
